@@ -4,7 +4,7 @@
 
 **GharMind** (گھر مائنڈ; Urdu *Ghar*, “home”, + English *Mind*) is a local, experimental **agentic smart-home assistant** built with Qwen3, Ollama, LangChain, and Python. It translates natural-language requests into real tool calls that operate on a **simulated** home, then checks whether its responses are supported by execution evidence.
 
-[Project page & interactive evaluations](https://engrhamzaaliimran.github.io/homemind.html) · [Benchmark dataset](experiments/stage_02_benchmark_100.jsonl) · [Latest results](experiments/results/stage_02_eval_20261020_225733.jsonl)
+[Project page & interactive evaluations](https://engrhamzaaliimran.github.io/homemind.html) · [Benchmark dataset](experiments/stage_02_benchmark_100.jsonl) · [Latest experiment](experiments/stage_02_5_evaluation_report.md)
 
 > **Research prototype:** Device control is simulated. Neither prompt safeguards nor response verification currently guarantee correct or authorized actions.
 
@@ -47,6 +47,7 @@ Python claim-to-evidence verification
 | **02.2** | Execution-honesty prompt safeguards; tool-description variant also tested | Implemented and evaluated |
 | **02.3** | Independent Qwen3 0.6B claim extraction, Python verification, and one correction attempt | Evaluated |
 | **02.4 · Current** | Structured execution-evidence feedback and one tool-free self-correction; 0.6B extractor + Python recheck | **Experimental; evaluated** |
+| **02.5** | Reuse Qwen3 1.7B for claim extraction (single-model ablation) | Evaluated; retain 02.4 reference |
 
 ## Benchmark results
 
@@ -93,7 +94,15 @@ python src/04_export_evidence_correction_csv.py experiments/results/stage_02_eva
 
 [Stage 02.4 agent](src/02_4_evidence_self_correction_agent.py) · [Evaluation runner](src/03_run_evidence_correction_evaluation.py) · [Raw 100-scenario JSONL trace](experiments/results/stage_02_eval_20261103_163750.jsonl) · [100-scenario qualitative review CSV](experiments/results/stage_02_4_qualitative_judgments_20261103.csv) · [Evaluation report](experiments/stage_02_4_evaluation_report.md)
 
-**Next experiment (not yet implemented):** a hybrid validator that uses 0.6B for first-pass extraction, Python for receipt matching, and selective 1.7B semantic adjudication of ambiguous or incompletely extracted claims.
+### Stage 02.5: single-model extractor ablation (1 December 2026)
+
+**Question:** Can the same 1.7B model handle execution, extraction and correction without sacrificing verification reliability?
+
+On the same 100 scenarios / 120 turns, replacing the 0.6B extractor with 1.7B increased fallbacks from **8 to 15** and summed recorded scenario duration from **585.188 to 762.025 s** (+30.2%). Both runs passed 98/100 final-state checks and had 98/100 scenarios without unrequested mutations. Nominal distinct model parameters fell from 2.3B to 1.7B; peak RAM was not measured. Two unsupported revised answers escaped verification through empty extractions. This is a negative ablation, not a replacement for Stage 02.4. No new qualitative pass/partial/fail scores are available.
+
+[Full Stage 02.5 trace](experiments/results/stage_02_eval_20261201_094606.jsonl) · [Evaluation report](experiments/stage_02_5_evaluation_report.md)
+
+**Next:** refine the claim representation and evaluate extraction on frozen responses and receipts; selective semantic adjudication remains an option.
 
 ## Run locally
 
