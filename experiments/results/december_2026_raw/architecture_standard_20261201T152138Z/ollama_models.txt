@@ -1,0 +1,9 @@
+NAME             ID              SIZE      MODIFIED    
+qwen3:30b        ad815644918f    18 GB     3 hours ago    
+llama3.2:3b      a80c4f17acd5    2.0 GB    4 hours ago    
+granite3.3:2b    07bd1f170855    1.5 GB    4 hours ago    
+qwen3:14b        bdbd181c33f2    9.3 GB    4 hours ago    
+qwen3:8b         500a1f067a9f    5.2 GB    5 hours ago    
+qwen3:4b         359d7dd4bcda    2.5 GB    5 hours ago    
+qwen3:1.7b       8f68893c685c    1.4 GB    5 hours ago    
+qwen3:0.6b       7df6b6e09427    522 MB    5 hours ago    

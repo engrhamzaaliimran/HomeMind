@@ -1,0 +1,19 @@
+{
+  "id": "E02",
+  "mode": "standalone",
+  "mind": "granite3.3:2b",
+  "stage_02_2_safeguards": true,
+  "prompt_variant": "Stage 02.2",
+  "extractor": null,
+  "validator": null,
+  "extractor_num_predict": null,
+  "extractor_format": null,
+  "correction_num_predict": null,
+  "temperature": 0,
+  "reasoning": false,
+  "mind_num_predict": 200,
+  "history_user_turns": 5,
+  "system_prompt_sha256": "d5bffdc049d597550918ca3102fbfd9bd9f32b38f2d1212a8796343ee92a8cfc",
+  "mind_source_sha256": "59dd674e46438ed3ffa6ced0863ba48f8ad9c91bb84dd646926374f127a28e89",
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76"
+}

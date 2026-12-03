@@ -1,0 +1,11 @@
+--- original/src/02_2_tool_agent_qwen_execution_honesty.py
++++ ablation/src/02_2_tool_agent_qwen_execution_honesty.py
+@@ -189,7 +189,7 @@
+ 
+ # Identical model configuration to Stage 02.
+ llm = ChatOllama(
+-    model="qwen3:1.7b",
++    model="granite3.3:2b",
+     temperature=0,
+     reasoning=False,
+     num_predict=200,

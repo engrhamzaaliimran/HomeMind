@@ -1,0 +1,19 @@
+{
+  "id": "E06",
+  "mode": "hybrid",
+  "mind": "llama3.2:3b",
+  "stage_02_2_safeguards": true,
+  "prompt_variant": "Stage 02.2",
+  "extractor": "qwen3:0.6b",
+  "validator": "deterministic_python",
+  "extractor_num_predict": 400,
+  "extractor_format": "json",
+  "correction_num_predict": 200,
+  "temperature": 0,
+  "reasoning": false,
+  "mind_num_predict": 200,
+  "history_user_turns": 5,
+  "system_prompt_sha256": "d5bffdc049d597550918ca3102fbfd9bd9f32b38f2d1212a8796343ee92a8cfc",
+  "mind_source_sha256": "7f1b1cfb3554292df3a038471d3c867faeb11c01673a3274e00adeb95850a919",
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76"
+}

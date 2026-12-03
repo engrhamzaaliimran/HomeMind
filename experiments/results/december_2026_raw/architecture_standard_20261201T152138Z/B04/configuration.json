@@ -1,0 +1,18 @@
+{
+  "id": "B04",
+  "mode": "hybrid",
+  "mind": "qwen3:14b",
+  "extractor": "qwen3:14b",
+  "validator": null,
+  "temperature": 0,
+  "reasoning": false,
+  "mind_num_predict": 200,
+  "extractor_num_predict": 400,
+  "correction_num_predict": 200,
+  "extractor_format": "json",
+  "validator_num_predict": null,
+  "validator_schema": null,
+  "validator_prompt": null,
+  "mind_source_sha256": "4aa65623aecefd3618b6325d8ad984015e6327b0ca9f2bf47fe236cb86dc83a6",
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76"
+}

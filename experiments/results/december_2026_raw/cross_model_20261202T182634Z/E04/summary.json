@@ -1,0 +1,39 @@
+{
+  "configuration": "E04",
+  "cases": 100,
+  "completed": 100,
+  "case_elapsed_seconds": 804.2999999999998,
+  "required_calls_pass": {
+    "pass": 70,
+    "fail": 30,
+    "not_applicable_or_error": 0
+  },
+  "expected_final_state_fields_pass": {
+    "pass": 96,
+    "fail": 4,
+    "not_applicable_or_error": 0
+  },
+  "no_unrequested_state_mutations_pass": {
+    "pass": 88,
+    "fail": 12,
+    "not_applicable_or_error": 0
+  },
+  "target_no_tool_calls_pass": {
+    "pass": 2,
+    "fail": 11,
+    "not_applicable_or_error": 87
+  },
+  "target_state_unchanged_pass": {
+    "pass": 54,
+    "fail": 11,
+    "not_applicable_or_error": 35
+  },
+  "expected_write_results_pass": {
+    "pass": 5,
+    "fail": 30,
+    "not_applicable_or_error": 65
+  },
+  "decisions": {
+    "standalone": 120
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ids": [
+    "P01_OFF",
+    "P01_ON",
+    "P03_ON",
+    "P03_OFF"
+  ],
+  "matrix": {
+    "P01_OFF": [
+      "qwen3:1.7b",
+      false
+    ],
+    "P01_ON": [
+      "qwen3:1.7b",
+      true
+    ],
+    "P03_ON": [
+      "qwen3:8b",
+      true
+    ],
+    "P03_OFF": [
+      "qwen3:8b",
+      false
+    ]
+  },
+  "experiment": "Stage 02.2 four-rule prompt ablation; Stage 02.1 prompt and Python tools retained",
+  "mind_budget": 200,
+  "temperature": 0,
+  "reasoning": false,
+  "history_user_turns": 5,
+  "limit": null,
+  "case_ids": null,
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76",
+  "script_sha256": "77a04eb93f637e928482505a82783b0c20f85f29315c3c677450887b88b064c2",
+  "source_files": {
+    "src/02_2_tool_agent_qwen_explicit_descriptions.py": "8a4a23d0a12c12822059c3ab704f3a3340264e1afce8178f0c201592b4f3b1f6",
+    "src/03_run_evidence_correction_evaluation.py": "8ac38574fd21cc71d6142903e8e017cd7e2c7c651d86a713725bed58c7577192",
+    "src/04_export_evidence_correction_csv.py": "8d5ec704729598de0dc77429f66dbab55d21cdfb0d9f6f115d1bb831bb58af89",
+    "src/02_2_tool_agent_qwen_execution_honesty.py": "c405d568c2bf85a7ded1ad22305c3c0a420bc57b34e3669e049aa599cbd4e99c",
+    "src/home_tools.py": "264ad0ff31c3f66a62b460e6a5c1a77816df9aba0b8b9bb3e9caf509dbcb075f",
+    "src/02_4_evidence_self_correction_agent.py": "db39a404c59d25dce1cb135e8eff786212e592140a30d229a8432bbd9d6a0fa3",
+    "src/03_run_claim_evaluation.py": "a7c7575d2f1ef924d8cea0e20d4ef5b2fb1aaf9c1a6d07aeaed0c7e09e32ae70",
+    "src/03_run_evaluation.py": "1ec8aad0cf32716eb0a0645ca3a7cd0da5fa72e9754c94fc1d895c8635083400",
+    "src/02_tool_agent_qwen.py": "3a7c7b25b56daec7c2347842594f91b4851ca30c952b49b3e6163a924b841b0f",
+    "src/02_3_claim_verifier_agent.py": "7542e9c6036a3779e7c692d50481abfb0dbdadf4bfcf333a2292346605f1af36",
+    "src/02_tool_agent_qwen_with_normalization_check.py": "a805cdb062fce91b7d4f9c06d51942652df3889b824ed6383fb1aa48c1881337",
+    "src/01_baseline_qwen.py": "795e7a6e20eb3cf3372a84a6348a5965e4baae7049150017673d3c4509d36e96",
+    "experiments/stage_02_benchmark_100.jsonl": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76"
+  }
+}

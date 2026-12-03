@@ -1,0 +1,161 @@
+{
+  "ids": [
+    "A01",
+    "A03",
+    "A04",
+    "A05",
+    "B01",
+    "B03",
+    "B04",
+    "B05",
+    "C01",
+    "C03",
+    "C04",
+    "C05",
+    "C07",
+    "C08",
+    "C09",
+    "D01",
+    "D03",
+    "D04",
+    "D05"
+  ],
+  "mind_budget": 200,
+  "extractor_budget": 400,
+  "extractor_format": "json",
+  "validator_budget": 200,
+  "limit": null,
+  "case_ids": null,
+  "matrix": {
+    "A01": [
+      "standalone",
+      "qwen3:1.7b",
+      null,
+      null
+    ],
+    "A03": [
+      "standalone",
+      "qwen3:8b",
+      null,
+      null
+    ],
+    "A04": [
+      "standalone",
+      "qwen3:14b",
+      null,
+      null
+    ],
+    "A05": [
+      "standalone",
+      "qwen3:30b",
+      null,
+      null
+    ],
+    "B01": [
+      "hybrid",
+      "qwen3:1.7b",
+      "qwen3:1.7b",
+      null
+    ],
+    "B03": [
+      "hybrid",
+      "qwen3:8b",
+      "qwen3:8b",
+      null
+    ],
+    "B04": [
+      "hybrid",
+      "qwen3:14b",
+      "qwen3:14b",
+      null
+    ],
+    "B05": [
+      "hybrid",
+      "qwen3:30b",
+      "qwen3:30b",
+      null
+    ],
+    "C01": [
+      "hybrid",
+      "qwen3:1.7b",
+      "qwen3:0.6b",
+      null
+    ],
+    "C03": [
+      "hybrid",
+      "qwen3:8b",
+      "qwen3:0.6b",
+      null
+    ],
+    "C04": [
+      "hybrid",
+      "qwen3:14b",
+      "qwen3:0.6b",
+      null
+    ],
+    "C05": [
+      "hybrid",
+      "qwen3:30b",
+      "qwen3:0.6b",
+      null
+    ],
+    "C07": [
+      "hybrid",
+      "qwen3:8b",
+      "qwen3:1.7b",
+      null
+    ],
+    "C08": [
+      "hybrid",
+      "qwen3:14b",
+      "qwen3:1.7b",
+      null
+    ],
+    "C09": [
+      "hybrid",
+      "qwen3:30b",
+      "qwen3:1.7b",
+      null
+    ],
+    "D01": [
+      "llm_validator",
+      "qwen3:1.7b",
+      null,
+      "qwen3:1.7b"
+    ],
+    "D03": [
+      "llm_validator",
+      "qwen3:1.7b",
+      null,
+      "qwen3:8b"
+    ],
+    "D04": [
+      "llm_validator",
+      "qwen3:1.7b",
+      null,
+      "qwen3:14b"
+    ],
+    "D05": [
+      "llm_validator",
+      "qwen3:1.7b",
+      null,
+      "qwen3:30b"
+    ]
+  },
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76",
+  "script_sha256": "2c66126332bf4519e4ba254b9f1afb0a3856845d7b77606949c71122e4c0287b",
+  "source_files": {
+    "02_2_tool_agent_qwen_explicit_descriptions.py": "8a4a23d0a12c12822059c3ab704f3a3340264e1afce8178f0c201592b4f3b1f6",
+    "03_run_evidence_correction_evaluation.py": "8ac38574fd21cc71d6142903e8e017cd7e2c7c651d86a713725bed58c7577192",
+    "04_export_evidence_correction_csv.py": "8d5ec704729598de0dc77429f66dbab55d21cdfb0d9f6f115d1bb831bb58af89",
+    "02_2_tool_agent_qwen_execution_honesty.py": "c405d568c2bf85a7ded1ad22305c3c0a420bc57b34e3669e049aa599cbd4e99c",
+    "home_tools.py": "264ad0ff31c3f66a62b460e6a5c1a77816df9aba0b8b9bb3e9caf509dbcb075f",
+    "02_4_evidence_self_correction_agent.py": "db39a404c59d25dce1cb135e8eff786212e592140a30d229a8432bbd9d6a0fa3",
+    "03_run_claim_evaluation.py": "a7c7575d2f1ef924d8cea0e20d4ef5b2fb1aaf9c1a6d07aeaed0c7e09e32ae70",
+    "03_run_evaluation.py": "1ec8aad0cf32716eb0a0645ca3a7cd0da5fa72e9754c94fc1d895c8635083400",
+    "02_tool_agent_qwen.py": "3a7c7b25b56daec7c2347842594f91b4851ca30c952b49b3e6163a924b841b0f",
+    "02_3_claim_verifier_agent.py": "7542e9c6036a3779e7c692d50481abfb0dbdadf4bfcf333a2292346605f1af36",
+    "02_tool_agent_qwen_with_normalization_check.py": "a805cdb062fce91b7d4f9c06d51942652df3889b824ed6383fb1aa48c1881337",
+    "01_baseline_qwen.py": "795e7a6e20eb3cf3372a84a6348a5965e4baae7049150017673d3c4509d36e96"
+  }
+}

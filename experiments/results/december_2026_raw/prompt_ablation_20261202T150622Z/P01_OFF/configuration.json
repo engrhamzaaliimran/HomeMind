@@ -1,0 +1,17 @@
+{
+  "id": "P01_OFF",
+  "mode": "standalone",
+  "mind": "qwen3:1.7b",
+  "stage_02_2_safeguards": false,
+  "prompt_variant": "Stage 02.1",
+  "historical_control": "A01",
+  "extractor": null,
+  "validator": null,
+  "temperature": 0,
+  "reasoning": false,
+  "mind_num_predict": 200,
+  "history_user_turns": 5,
+  "system_prompt_sha256": "7787803196080401e6da8f427e04e3d457782abcd37aedced066a8819d72a656",
+  "mind_source_sha256": "e8aeddcf80b789ca292033b3e574855f548253b63ad512674948c4a8bad2ded9",
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76"
+}

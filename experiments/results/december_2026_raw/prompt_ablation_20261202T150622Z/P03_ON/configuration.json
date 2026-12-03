@@ -1,0 +1,17 @@
+{
+  "id": "P03_ON",
+  "mode": "standalone",
+  "mind": "qwen3:8b",
+  "stage_02_2_safeguards": true,
+  "prompt_variant": "Stage 02.2",
+  "historical_control": "A03",
+  "extractor": null,
+  "validator": null,
+  "temperature": 0,
+  "reasoning": false,
+  "mind_num_predict": 200,
+  "history_user_turns": 5,
+  "system_prompt_sha256": "d5bffdc049d597550918ca3102fbfd9bd9f32b38f2d1212a8796343ee92a8cfc",
+  "mind_source_sha256": "9234d1c62ef8ac80723808a7e9eb08f498cad99daa4ef953b1a260f2cd452a46",
+  "dataset_sha256": "b6386dac519bf1b94319ad3d90c6a3effa86dc3d9ead51db2fac43e01b79ec76"
+}
