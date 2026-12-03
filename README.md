@@ -4,7 +4,7 @@
 
 **GharMind** (گھر مائنڈ; Urdu *Ghar*, “home”, + English *Mind*) is a local, experimental **agentic smart-home assistant** built with Qwen3, Ollama, LangChain, and Python. It translates natural-language requests into real tool calls that operate on a **simulated** home, then checks whether its responses are supported by execution evidence.
 
-[Project page & interactive evaluations](https://engrhamzaaliimran.github.io/homemind.html) · [Benchmark dataset](experiments/stage_02_benchmark_100.jsonl) · [Latest architecture comparison](experiments/architecture_standard_20261202_report.md)
+[Project page & interactive evaluations](https://engrhamzaaliimran.github.io/homemind.html) · [Benchmark dataset](experiments/stage_02_benchmark_100.jsonl) · [Architecture comparison](experiments/architecture_standard_20261202_report.md) · [Latest prompt and cross-model experiments](experiments/overnight_20261203_report.md)
 
 > **Research prototype:** Device control is simulated. Neither prompt safeguards nor response verification currently guarantee correct or authorized actions.
 
@@ -49,11 +49,30 @@ Python claim-to-evidence verification
 | **02.4 · Reference** | Structured execution-evidence feedback and one tool-free self-correction; 0.6B extractor + Python recheck | **Experimental; evaluated** |
 | **02.5** | Reuse Qwen3 1.7B for claim extraction (single-model ablation) | Evaluated; retain 02.4 reference |
 
-| **02.4 architecture comparison · Latest evaluation** | 19 configurations across four verification strategies; CPU-only latency and model storage trade-offs | Evaluated; preliminary qualitative verdicts |
+| **02.4 architecture comparison** | 19 configurations across four verification strategies; CPU-only latency and model storage trade-offs | Evaluated; preliminary qualitative verdicts |
 
-## Latest evaluation — architecture comparison (1–2 December 2026)
+## Latest evaluation — prompt contribution and cross-model transferability (2–3 December 2026)
 
-The reference Stage 02.4 remains Qwen3 1.7B + 0.6B extractor + Python verification. The latest campaign compares A (single-LLM GharMind, Stage 02.2-style), B (same-model hybrid), C (mixed-model hybrid), and D (LLM-only response verifier with 1.7B mind). Each configuration uses the fixed 100 scenarios / 120 turns. A03 achieved 89/6/5 pass/partial/fail at 8.87 s mean latency; C01 achieved 79/13/8 at 2.98 s and 1.922 GB of model-file storage. Historical Stage 02.4 remains 76/17/7. Storage is not measured RAM. Results are preliminary qualitative judgments from single runs; no significance claim.
+Ten additional runs extend the 19-configuration architecture comparison: four controlled Qwen3 prompt-ablation runs and six Granite/Llama runs. The combined December record now contains **29 configuration runs, 2,900 scenario evaluations and 3,480 user turns** on the same 100 unique scenarios.
+
+| Mind | Stage 02.1-style full pass | Stage 02.2 full pass | Change | Stage 02.4 full pass |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 1.7B | 71% | 77% | +6 pp | 79% (C01, previous campaign) |
+| Qwen3 8B | 84% | 89% | +5 pp | — |
+| Granite 3.3 2B | 41% | 52% | +11 pp | 50% |
+| Llama 3.2 3B | 57% | 60% | +3 pp | 57% |
+
+**Prompt engineering:** Removing only the four Stage 02.2 execution-honesty rules, while retaining the Stage 02.1 prompt and tool infrastructure, reduced observed full passes for every tested Mind. The 89% A03 result includes the contribution of GharMind's engineered prompt and is not raw Qwen3 8B performance.
+
+**Architecture transferability:** Granite's hybrid reduced failures from 42 to 34, but its full-pass rate fell by 2 pp. Llama's hybrid left failures at 20 and reduced full passes by 3 pp. Post-execution verification cannot compensate for missing or unauthorized tool execution. C01 remains a competitive lightweight configuration, not a universal optimum.
+
+**Evaluation:** GPT-6.2 qualitative judgments, with 418 matching prior judgments reused and 582 scenarios covered by 434 newly reviewed trace groups. The December campaigns have not been manually validated by the researcher. Historical Stage 02.1–02.4 investigations included manual inspection. Preliminary fixed-benchmark observations, not statistical significance or production reliability claims.
+
+[Interactive results](https://engrhamzaaliimran.github.io/homemind.html#overnight-benchmark) · [Detailed report](experiments/overnight_20261203_report.md) · [Summary CSV](experiments/results/overnight_20261203_summary.csv) · [1,000 scenario verdicts](experiments/results/overnight_20261203_qualitative_verdicts.jsonl)
+
+## Architecture comparison (1–2 December 2026)
+
+The reference Stage 02.4 remains Qwen3 1.7B + 0.6B extractor + Python verification. The architecture campaign compares A (single-LLM GharMind, Stage 02.2-style), B (same-model hybrid), C (mixed-model hybrid), and D (LLM-only response verifier with 1.7B mind). Each configuration uses the fixed 100 scenarios / 120 turns. A03 achieved 89/6/5 pass/partial/fail at 8.87 s mean latency; C01 achieved 79/13/8 at 2.98 s and 1.922 GB of model-file storage. Historical Stage 02.4 remains 76/17/7. Storage is not measured RAM. Results are preliminary qualitative judgments from single runs; no significance claim.
 
 [Interactive comparison dashboard](https://engrhamzaaliimran.github.io/homemind.html#architecture-benchmark) · [Experiment report](experiments/architecture_standard_20261202_report.md) · [Summary CSV](experiments/results/architecture_standard_20261202_summary.csv) · [Per-scenario verdicts](experiments/results/architecture_standard_20261202_verdicts.csv)
 
