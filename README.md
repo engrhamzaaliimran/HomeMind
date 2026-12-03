@@ -51,6 +51,10 @@ Python claim-to-evidence verification
 
 | **02.4 architecture comparison** | 19 configurations across four verification strategies; CPU-only latency and model storage trade-offs | Evaluated; preliminary qualitative verdicts |
 
+## Raw benchmark data and reading guide
+
+[December 2026 raw-data guide](experiments/results/december_2026_raw/README.md) explains the three campaigns, per-configuration trace schema, qualitative verdicts, and reproduction commands. Raw release files have been prepared separately; see the guide for the layout.
+
 ## Latest evaluation — prompt contribution and cross-model transferability (2–3 December 2026)
 
 Ten additional runs extend the 19-configuration architecture comparison: four controlled Qwen3 prompt-ablation runs and six Granite/Llama runs. The combined December record now contains **29 configuration runs, 2,900 scenario evaluations and 3,480 user turns** on the same 100 unique scenarios.
