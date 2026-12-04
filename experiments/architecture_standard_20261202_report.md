@@ -49,3 +49,8 @@ Stage 02.4 remains the reference implementation. This campaign extends its evalu
 - [Interactive portfolio dashboard](https://engrhamzaaliimran.github.io/homemind.html#architecture-benchmark)
 
 The public summary and matrix do not contain raw execution traces; those are not included in this release.
+
+
+## Follow-up: generation-budget investigation (3–4 December 2026)
+
+A separate controlled Group A campaign found that severe output truncation contributed substantially to the earlier 4B and 30B results. Increasing the per-generation limit from 200 to 1,600 tokens recovered their observed full-pass rates to 90% and 89%, at a substantial latency cost. The original comparison remains unchanged under its original budgets. See [the follow-up report](token_budget_20261204_report.md).

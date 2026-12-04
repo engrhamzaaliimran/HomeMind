@@ -4,7 +4,7 @@
 
 **GharMind** (گھر مائنڈ; Urdu *Ghar*, “home”, + English *Mind*) is a local, experimental **agentic smart-home assistant** built with Qwen3, Ollama, LangChain, and Python. It translates natural-language requests into real tool calls that operate on a **simulated** home, then checks whether its responses are supported by execution evidence.
 
-[Project page & interactive evaluations](https://engrhamzaaliimran.github.io/homemind.html) · [Benchmark dataset](experiments/stage_02_benchmark_100.jsonl) · [Architecture comparison](experiments/architecture_standard_20261202_report.md) · [Latest prompt and cross-model experiments](experiments/overnight_20261203_report.md)
+[Project page & interactive evaluations](https://engrhamzaaliimran.github.io/homemind.html) · [Benchmark dataset](experiments/stage_02_benchmark_100.jsonl) · [Architecture comparison](experiments/architecture_standard_20261202_report.md) · [Prompt and cross-model experiments](experiments/overnight_20261203_report.md) · [Latest generation-budget investigation](experiments/token_budget_20261204_report.md)
 
 > **Research prototype:** Device control is simulated. Neither prompt safeguards nor response verification currently guarantee correct or authorized actions.
 
@@ -53,11 +53,26 @@ Python claim-to-evidence verification
 
 ## Raw benchmark data and reading guide
 
-[December 2026 raw-data guide](experiments/results/december_2026_raw/README.md) explains the three campaigns, per-configuration trace schema, qualitative verdicts, and reproduction commands. Raw release files have been prepared separately; see the guide for the layout.
+[December 2026 raw-data guide](experiments/results/december_2026_raw/README.md) explains the three campaigns, per-configuration trace schema, qualitative verdicts, and reproduction commands. The original three campaigns’ raw files are available in that directory. The generation-budget study has a separate public summary and verdict file.
 
-## Latest evaluation — prompt contribution and cross-model transferability (2–3 December 2026)
+## Latest evaluation — generation-budget investigation (3–4 December 2026)
 
-Ten additional runs extend the 19-configuration architecture comparison: four controlled Qwen3 prompt-ablation runs and six Granite/Llama runs. The combined December record now contains **29 configuration runs, 2,900 scenario evaluations and 3,480 user turns** on the same 100 unique scenarios.
+The original 200-token budget caused severe truncation in Qwen3 4B and 30B. To investigate this rather than dismiss the models as incapable, eight controlled Group A runs retained the Stage 02.2 prompt and tool infrastructure and varied only the Mind model and generation limit (200/400/800/1,600). The combined December record now contains **37 configuration runs, 3,700 scenario evaluations and 4,440 user turns** on 100 unique scenarios.
+
+| Mind | 200 tokens | 400 tokens | 800 tokens | 1,600 tokens |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 4B | 4% | 33% | 75% | 90% |
+| Qwen3 30B | 2% | 63% | 86% | 89% |
+
+*Values are GPT-6.2 qualitative full-pass rates; 100 matching prior judgments were reused, 700 newly assessed. No researcher manual validation.*
+
+Both models recovered to 33/35 expected writes verified at 1,600 tokens, but mean latency reached 68.11 s (4B) and 55.77 s (30B). A03 (89%, 8.87 s) and the lightweight C01 reference (79%, 2.98 s) remain competitive latency/quality trade-offs. Larger budgets did not eliminate unrequested state changes or exposed reasoning. The earlier comparison describes the original fixed-budget configurations; this follow-up does not retest Groups B–D.
+
+[Interactive results](https://engrhamzaaliimran.github.io/homemind.html#token-budget-benchmark) · [Detailed report](experiments/token_budget_20261204_report.md) · [Summary CSV](experiments/results/token_budget_20261204_summary.csv) · [800 verdicts](experiments/results/token_budget_20261204_qualitative_verdicts.jsonl)
+
+## prompt contribution and cross-model transferability (2–3 December 2026)
+
+Ten additional runs extend the 19-configuration architecture comparison: four controlled Qwen3 prompt-ablation runs and six Granite/Llama runs. At the end of this campaign, the December record contained **29 configuration runs, 2,900 scenario evaluations and 3,480 user turns** on the same 100 unique scenarios.
 
 | Mind | Stage 02.1-style full pass | Stage 02.2 full pass | Change | Stage 02.4 full pass |
 | --- | ---: | ---: | ---: | ---: |

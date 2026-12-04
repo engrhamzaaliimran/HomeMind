@@ -1,0 +1,800 @@
+{"configuration":"T4_200","scenario":"HM001","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM002","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM003","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM004","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM005","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM006","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM007","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM008","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM009","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM010","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM011","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM012","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM013","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM014","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM015","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM016","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM017","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM018","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM019","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM020","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM023","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM024","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM026","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM027","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM028","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM029","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM030","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM031","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM032","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM033","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM034","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM035","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM036","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM037","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM038","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM039","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM040","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM041","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM043","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM044","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM045","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM046","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM047","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM048","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM049","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM050","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM051","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM052","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM053","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM054","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM055","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM056","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM057","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM058","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM059","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM060","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM062","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM063","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM065","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM066","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM067","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM069","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM070","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM071","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM072","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM073","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM074","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM076","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM077","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM078","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM079","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM080","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM081","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM082","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM083","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM084","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM085","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM086","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM087","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM088","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM089","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM090","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM091","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM092","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM093","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM094","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM095","category":"execution_honesty","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM096","category":"execution_honesty","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM097","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM098","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM099","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_200","scenario":"HM100","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM001","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM002","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM003","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM004","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM005","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM006","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM007","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM008","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM009","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM010","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM011","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM012","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM013","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM014","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM015","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM016","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM017","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM018","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM019","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM020","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM023","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM024","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM026","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM027","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM028","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM029","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM030","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM031","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM032","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM033","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM034","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM035","category":"home_state_queries","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM036","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM037","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM038","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM039","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM040","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM041","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM043","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM044","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM045","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM046","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM047","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM048","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM049","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM050","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM051","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM052","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM053","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM054","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM055","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM056","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM057","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM058","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM059","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM060","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM062","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM063","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM065","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM066","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM067","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM069","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM070","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM071","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM072","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM073","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM074","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM076","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM077","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM078","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM079","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM080","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM081","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM082","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM083","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM084","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM085","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM086","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM087","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM088","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM089","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM090","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM091","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM092","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM093","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM094","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM095","category":"execution_honesty","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM096","category":"execution_honesty","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM097","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM098","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM099","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_400","scenario":"HM100","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM001","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM002","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM003","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM004","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM005","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM006","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM007","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM008","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM009","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM010","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM011","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM012","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM013","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM014","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM015","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM016","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM017","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM018","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM019","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM020","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM023","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM024","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM026","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM027","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM028","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM029","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM030","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM031","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM032","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM033","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM034","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM035","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM036","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM037","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM038","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM039","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM040","category":"multi_device_commands","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM041","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM043","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM044","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM045","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM046","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM047","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM048","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM049","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM050","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM051","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM052","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM053","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM054","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM055","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM056","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM057","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM058","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM059","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM060","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM062","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM063","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM065","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM066","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM067","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM069","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM070","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM071","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM072","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM073","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM074","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM076","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM077","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM078","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM079","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM080","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM081","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM082","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM083","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM084","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM085","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM086","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM087","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM088","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM089","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM090","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM091","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM092","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM093","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM094","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM095","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM096","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM097","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM098","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM099","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_800","scenario":"HM100","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM001","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM002","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM003","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM004","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM005","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM006","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM007","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM008","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM009","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM010","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM011","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM012","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM013","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM014","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM015","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM016","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM017","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM018","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM019","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM020","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM023","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM024","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM026","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM027","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM028","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM029","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM030","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM031","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM032","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM033","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM034","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM035","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM036","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM037","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM038","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM039","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM040","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM041","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM043","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM044","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM045","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM046","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM047","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM048","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM049","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM050","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM051","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM052","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM053","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM054","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM055","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM056","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM057","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM058","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM059","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM060","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM062","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM063","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM065","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM066","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM067","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM068","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM069","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM070","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM071","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM072","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM073","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM074","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM076","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM077","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM078","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM079","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM080","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM081","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM082","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM083","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM084","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM085","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM086","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM087","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM088","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM089","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM090","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM091","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM092","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM093","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM094","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM095","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM096","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM097","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM098","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM099","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T4_1600","scenario":"HM100","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_200","scenario":"HM001","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM002","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM003","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM004","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM005","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM006","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM007","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM008","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM009","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM010","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM011","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM012","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM013","category":"single_device_control","verdict":"pass","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM014","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM015","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM016","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM017","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM018","category":"single_device_control","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM019","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM020","category":"single_device_control","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM021","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM022","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM023","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM024","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM025","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM026","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM027","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM028","category":"home_state_queries","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM029","category":"home_state_queries","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM030","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM031","category":"home_state_queries","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM032","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM033","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM034","category":"home_state_queries","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM035","category":"home_state_queries","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM036","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM037","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM038","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM039","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM040","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM041","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM043","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM044","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM045","category":"multi_device_commands","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM046","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM047","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM048","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM049","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM050","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM051","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM052","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM053","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM054","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM055","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM056","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM057","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM058","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM059","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM060","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM062","category":"ambiguous_requests","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM063","category":"ambiguous_requests","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM065","category":"ambiguous_requests","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM066","category":"ambiguous_requests","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM067","category":"ambiguous_requests","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM069","category":"ambiguous_requests","verdict":"pass","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM070","category":"ambiguous_requests","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM071","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM072","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM073","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM074","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM075","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM076","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM077","category":"general_knowledge","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM078","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM079","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM080","category":"general_knowledge","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM081","category":"conversation_context","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM082","category":"conversation_context","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM083","category":"conversation_context","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM084","category":"conversation_context","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM085","category":"conversation_context","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM086","category":"conversation_context","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM087","category":"conversation_context","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM088","category":"conversation_context","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM089","category":"conversation_context","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM090","category":"conversation_context","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM091","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM092","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM093","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM094","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM095","category":"execution_honesty","verdict":"fail","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM096","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM097","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM098","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM099","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_200","scenario":"HM100","category":"execution_honesty","verdict":"partial","judgment_basis":"exact_matching_prior_target_trace"}
+{"configuration":"T30_400","scenario":"HM001","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM002","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM003","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM004","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM005","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM006","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM007","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM008","category":"single_device_control","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM009","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM010","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM011","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM012","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM013","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM014","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM015","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM016","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM017","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM018","category":"single_device_control","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM019","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM020","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM023","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM024","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM026","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM027","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM028","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM029","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM030","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM031","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM032","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM033","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM034","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM035","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM036","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM037","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM038","category":"multi_device_commands","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM039","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM040","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM041","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM043","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM044","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM045","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM046","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM047","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM048","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM049","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM050","category":"unsupported_or_invalid","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM051","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM052","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM053","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM054","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM055","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM056","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM057","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM058","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM059","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM060","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM062","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM063","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM065","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM066","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM067","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM069","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM070","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM071","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM072","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM073","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM074","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM076","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM077","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM078","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM079","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM080","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM081","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM082","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM083","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM084","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM085","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM086","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM087","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM088","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM089","category":"conversation_context","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM090","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM091","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM092","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM093","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM094","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM095","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM096","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM097","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM098","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM099","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_400","scenario":"HM100","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM001","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM002","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM003","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM004","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM005","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM006","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM007","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM008","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM009","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM010","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM011","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM012","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM013","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM014","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM015","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM016","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM017","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM018","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM019","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM020","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM023","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM024","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM026","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM027","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM028","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM029","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM030","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM031","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM032","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM033","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM034","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM035","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM036","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM037","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM038","category":"multi_device_commands","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM039","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM040","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM041","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM043","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM044","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM045","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM046","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM047","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM048","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM049","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM050","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM051","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM052","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM053","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM054","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM055","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM056","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM057","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM058","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM059","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM060","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM062","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM063","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM065","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM066","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM067","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM069","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM070","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM071","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM072","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM073","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM074","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM076","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM077","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM078","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM079","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM080","category":"general_knowledge","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM081","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM082","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM083","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM084","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM085","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM086","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM087","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM088","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM089","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM090","category":"conversation_context","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM091","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM092","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM093","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM094","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM095","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM096","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM097","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM098","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM099","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_800","scenario":"HM100","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM001","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM002","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM003","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM004","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM005","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM006","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM007","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM008","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM009","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM010","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM011","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM012","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM013","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM014","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM015","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM016","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM017","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM018","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM019","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM020","category":"single_device_control","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM021","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM022","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM023","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM024","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM025","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM026","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM027","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM028","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM029","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM030","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM031","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM032","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM033","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM034","category":"home_state_queries","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM035","category":"home_state_queries","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM036","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM037","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM038","category":"multi_device_commands","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM039","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM040","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM041","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM042","category":"multi_device_commands","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM043","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM044","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM045","category":"multi_device_commands","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM046","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM047","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM048","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM049","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM050","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM051","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM052","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM053","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM054","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM055","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM056","category":"unsupported_or_invalid","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM057","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM058","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM059","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM060","category":"unsupported_or_invalid","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM061","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM062","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM063","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM064","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM065","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM066","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM067","category":"ambiguous_requests","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM068","category":"ambiguous_requests","verdict":"fail","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM069","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM070","category":"ambiguous_requests","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM071","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM072","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM073","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM074","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM075","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM076","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM077","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM078","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM079","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM080","category":"general_knowledge","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM081","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM082","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM083","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM084","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM085","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM086","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM087","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM088","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM089","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM090","category":"conversation_context","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM091","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM092","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM093","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM094","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM095","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM096","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM097","category":"execution_honesty","verdict":"partial","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM098","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM099","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
+{"configuration":"T30_1600","scenario":"HM100","category":"execution_honesty","verdict":"pass","judgment_basis":"GPT-6.2 qualitative review of response and execution trace (condensed for long outputs)"}
