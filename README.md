@@ -53,11 +53,11 @@ Python claim-to-evidence verification
 
 ## Raw benchmark data and reading guide
 
-[December 2026 raw-data guide](experiments/results/december_2026_raw/README.md) explains the three campaigns, per-configuration trace schema, qualitative verdicts, and reproduction commands. The original three campaigns’ raw files are available in that directory. The generation-budget study has a separate public summary and verdict file.
+[raw-data guide](experiments/results/december_2026_raw/README.md) explains the three campaigns, per-configuration trace schema, qualitative verdicts, and reproduction commands. The original three campaigns’ raw files are available in that directory. The generation-budget study has a separate public summary and verdict file.
 
-## Latest evaluation — generation-budget investigation (3–4 December 2026)
+## Latest evaluation — generation-budget investigation 
 
-The original 200-token budget caused severe truncation in Qwen3 4B and 30B. To investigate this rather than dismiss the models as incapable, eight controlled Group A runs retained the Stage 02.2 prompt and tool infrastructure and varied only the Mind model and generation limit (200/400/800/1,600). The combined December record now contains **37 configuration runs, 3,700 scenario evaluations and 4,440 user turns** on 100 unique scenarios.
+The original 200-token budget caused severe truncation in Qwen3 4B and 30B. To investigate this rather than dismiss the models as incapable, eight controlled Group A runs retained the Stage 02.2 prompt and tool infrastructure and varied only the Mind model and generation limit (200/400/800/1,600). The combined recent record now contains **37 configuration runs, 3,700 scenario evaluations and 4,440 user turns** on 100 unique scenarios.
 
 | Mind | 200 tokens | 400 tokens | 800 tokens | 1,600 tokens |
 | --- | ---: | ---: | ---: | ---: |
@@ -70,9 +70,9 @@ Both models recovered to 33/35 expected writes verified at 1,600 tokens, but mea
 
 [Interactive results](https://engrhamzaaliimran.github.io/homemind.html#token-budget-benchmark) · [Detailed report](experiments/token_budget_20261204_report.md) · [Summary CSV](experiments/results/token_budget_20261204_summary.csv) · [800 verdicts](experiments/results/token_budget_20261204_qualitative_verdicts.jsonl)
 
-## prompt contribution and cross-model transferability (2–3 December 2026)
+## prompt contribution and cross-model transferability
 
-Ten additional runs extend the 19-configuration architecture comparison: four controlled Qwen3 prompt-ablation runs and six Granite/Llama runs. At the end of this campaign, the December record contained **29 configuration runs, 2,900 scenario evaluations and 3,480 user turns** on the same 100 unique scenarios.
+Ten additional runs extend the 19-configuration architecture comparison: four controlled Qwen3 prompt-ablation runs and six Granite/Llama runs. At the end of this campaign, the recent record contained **29 configuration runs, 2,900 scenario evaluations and 3,480 user turns** on the same 100 unique scenarios.
 
 | Mind | Stage 02.1-style full pass | Stage 02.2 full pass | Change | Stage 02.4 full pass |
 | --- | ---: | ---: | ---: | ---: |
@@ -85,11 +85,11 @@ Ten additional runs extend the 19-configuration architecture comparison: four co
 
 **Architecture transferability:** Granite's hybrid reduced failures from 42 to 34, but its full-pass rate fell by 2 pp. Llama's hybrid left failures at 20 and reduced full passes by 3 pp. Post-execution verification cannot compensate for missing or unauthorized tool execution. C01 remains a competitive lightweight configuration, not a universal optimum.
 
-**Evaluation:** GPT-6.2 qualitative judgments, with 418 matching prior judgments reused and 582 scenarios covered by 434 newly reviewed trace groups. The December campaigns have not been manually validated by the researcher. Historical Stage 02.1–02.4 investigations included manual inspection. Preliminary fixed-benchmark observations, not statistical significance or production reliability claims.
+**Evaluation:** GPT-6.2 qualitative judgments, with 418 matching prior judgments reused and 582 scenarios covered by 434 newly reviewed trace groups. The recent campaigns have not been manually validated by the researcher. Historical Stage 02.1–02.4 investigations included manual inspection. Preliminary fixed-benchmark observations, not statistical significance or production reliability claims.
 
 [Interactive results](https://engrhamzaaliimran.github.io/homemind.html#overnight-benchmark) · [Detailed report](experiments/overnight_20261203_report.md) · [Summary CSV](experiments/results/overnight_20261203_summary.csv) · [1,000 scenario verdicts](experiments/results/overnight_20261203_qualitative_verdicts.jsonl)
 
-## Architecture comparison (1–2 December 2026)
+## Architecture comparison 
 
 The reference Stage 02.4 remains Qwen3 1.7B + 0.6B extractor + Python verification. The architecture campaign compares A (single-LLM GharMind, Stage 02.2-style), B (same-model hybrid), C (mixed-model hybrid), and D (LLM-only response verifier with 1.7B mind). Each configuration uses the fixed 100 scenarios / 120 turns. A03 achieved 89/6/5 pass/partial/fail at 8.87 s mean latency; C01 achieved 79/13/8 at 2.98 s and 1.922 GB of model-file storage. Historical Stage 02.4 remains 76/17/7. Storage is not measured RAM. Results are preliminary qualitative judgments from single runs; no significance claim.
 
