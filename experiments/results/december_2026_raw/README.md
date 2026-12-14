@@ -55,3 +55,7 @@ All archived text files are preserved byte-for-byte, including the original sour
 Platform: Intel Core i5-13600HX (14 cores/20 threads), 64 GB DDR5 at 4800 MT/s, Ubuntu 22.04.5 LTS, CPU-only inference. Model-file storage is not actual runtime RAM. Exact environment package versions and peak RAM are not established by these three archives.
 
 Derived reports: [Architecture comparison](../../architecture_standard_20261202_report.md) · [Follow-up experiments](../../overnight_20261203_report.md) · [Original summary CSV](../architecture_standard_20261202_summary.csv) · [Follow-up summary CSV](../overnight_20261203_summary.csv). [Interactive website](https://engrhamzaaliimran.github.io/homemind.html).
+
+## Edge deployment follow-up (10–14 December 2026)
+
+[ Raspberry Pi 5 latency and deployment results ](raspberry_pi5_20261214/) — four lightweight configurations; 400 completed scenarios, 480 timed turns. Separate from the workstation campaigns above; no new qualitative evaluation.
