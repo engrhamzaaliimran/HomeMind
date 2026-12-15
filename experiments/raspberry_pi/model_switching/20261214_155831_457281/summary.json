@@ -1,0 +1,166 @@
+{
+  "platform": "raspberry_pi_5_4gb",
+  "total_inference_calls": 2400,
+  "analysis_stage": 2,
+  "source": "Transcribed from the experiment's terminal aggregate output; values rounded to three decimals. Full raw records not yet uploaded.",
+  "results": {
+    "R1": {
+      "samples": 300,
+      "model": "qwen3:1.7b",
+      "metrics": {
+        "wall_seconds": {
+          "mean": 7.521,
+          "std": 0.112,
+          "median": 7.528,
+          "p95": 7.675
+        },
+        "loading_seconds": {
+          "mean": 0.002,
+          "std": 0.002,
+          "median": 0.001,
+          "p95": 0.008
+        },
+        "prompt_seconds": {
+          "mean": 0.505,
+          "std": 0.013,
+          "median": 0.501,
+          "p95": 0.533
+        },
+        "generation_seconds": {
+          "mean": 6.997,
+          "std": 0.107,
+          "median": 7.003,
+          "p95": 7.138
+        },
+        "tokens_per_second": {
+          "mean": 9.149,
+          "std": 0.139,
+          "median": 9.139,
+          "p95": 9.384
+        }
+      }
+    },
+    "R2": {
+      "samples": 300,
+      "model": "qwen3:0.6b",
+      "metrics": {
+        "wall_seconds": {
+          "mean": 2.837,
+          "std": 0.045,
+          "median": 2.826,
+          "p95": 2.922
+        },
+        "loading_seconds": {
+          "mean": 0.002,
+          "std": 0.002,
+          "median": 0.001,
+          "p95": 0.005
+        },
+        "prompt_seconds": {
+          "mean": 0.193,
+          "std": 0.005,
+          "median": 0.191,
+          "p95": 0.198
+        },
+        "generation_seconds": {
+          "mean": 2.627,
+          "std": 0.044,
+          "median": 2.617,
+          "p95": 2.711
+        },
+        "tokens_per_second": {
+          "mean": 24.365,
+          "std": 0.396,
+          "median": 24.455,
+          "p95": 24.804
+        }
+      }
+    },
+    "R3": {
+      "samples": 300,
+      "model": "qwen3:0.6b",
+      "metrics": {
+        "wall_seconds": {
+          "mean": 6.486,
+          "std": 0.929,
+          "median": 6.59,
+          "p95": 8.114
+        },
+        "loading_seconds": {
+          "mean": 3.6,
+          "std": 0.925,
+          "median": 3.734,
+          "p95": 5.241
+        },
+        "prompt_seconds": {
+          "mean": 0.245,
+          "std": 0.007,
+          "median": 0.244,
+          "p95": 0.249
+        },
+        "generation_seconds": {
+          "mean": 2.635,
+          "std": 0.042,
+          "median": 2.627,
+          "p95": 2.708
+        },
+        "tokens_per_second": {
+          "mean": 24.296,
+          "std": 0.376,
+          "median": 24.361,
+          "p95": 24.777
+        }
+      }
+    },
+    "R4": {
+      "samples": 300,
+      "model": "qwen3:1.7b",
+      "metrics": {
+        "wall_seconds": {
+          "mean": 13.297,
+          "std": 1.242,
+          "median": 13.109,
+          "p95": 15.387
+        },
+        "loading_seconds": {
+          "mean": 5.635,
+          "std": 1.213,
+          "median": 5.443,
+          "p95": 7.703
+        },
+        "prompt_seconds": {
+          "mean": 0.64,
+          "std": 0.012,
+          "median": 0.637,
+          "p95": 0.662
+        },
+        "generation_seconds": {
+          "mean": 7.015,
+          "std": 0.132,
+          "median": 7,
+          "p95": 7.15
+        },
+        "tokens_per_second": {
+          "mean": 9.127,
+          "std": 0.148,
+          "median": 9.143,
+          "p95": 9.273
+        }
+      }
+    }
+  },
+  "switching_overhead": {
+    "R3_vs_R2": {
+      "additional_wall_seconds": 3.649,
+      "percent_increase": 128.6,
+      "additional_loading_seconds": 3.598
+    },
+    "R4_vs_R1": {
+      "additional_wall_seconds": 5.776,
+      "percent_increase": 76.8,
+      "additional_loading_seconds": 5.633
+    },
+    "estimated_round_trip_wall_seconds": 9.425,
+    "estimated_round_trip_loading_seconds": 9.231
+  }
+}
