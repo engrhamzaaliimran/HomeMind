@@ -1,0 +1,4 @@
+comparison,switched_test,reused_test,additional_wall_seconds,percent_increase,additional_loading_seconds
+switch_to_0.6b,R3,R2,3.649,128.60,3.598
+switch_to_1.7b,R4,R1,5.776,76.80,5.633
+estimated_round_trip,,,9.425,,9.231
