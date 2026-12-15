@@ -28,5 +28,7 @@ Model loading dominates the additional latency for this controlled synthetic wor
 ## Experimental records
 
 - [Configuration](20261214_155831_457281/configuration.json)
+- [Summary CSV](20261214_155831_457281/summary.csv) — means, sample SDs, medians and P95 for each metric, one row per model pair.
+- [Switching overhead CSV](20261214_155831_457281/switching_overhead.csv) — matched contrasts and estimated round-trip cost.
 - [Aggregate statistics](20261214_155831_457281/summary.json) — transcribed from terminal output, rounded to three decimals.
 - Original runner and 2,400-record JSONL remain on the Pi pending upload; no synthetic raw measurements have been substituted.
