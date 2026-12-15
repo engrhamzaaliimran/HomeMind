@@ -55,6 +55,23 @@ Python claim-to-evidence verification
 
 [raw-data guide](experiments/results/december_2026_raw/README.md) explains the three campaigns, per-configuration trace schema, qualitative verdicts, and reproduction commands. The original three campaigns’ raw files are available in that directory. The generation-budget study has a separate public summary and verdict file.
 
+## Edge deployment — model-switching overhead
+
+A controlled Raspberry Pi 5 (4 GB RAM) microbenchmark isolates model loading from token generation. Four model pairs, 300 randomized repetitions per pair and two inference calls per repetition produced 2,400 records. The table reports the second inference (300 samples per row).
+
+| Model sequence | Mean latency (s) | Loading (s) | Generation (tokens/s) | P95 latency (s) |
+| --- | ---: | ---: | ---: | ---: |
+| 1.7B → 1.7B | 7.521 | 0.002 | 9.149 | 7.675 |
+| 0.6B → 0.6B | 2.837 | 0.002 | 24.365 | 2.922 |
+| 1.7B → 0.6B | 6.486 | 3.600 | 24.296 | 8.114 |
+| 0.6B → 1.7B | 13.297 | 5.635 | 9.127 | 15.387 |
+
+Switching adds 3.649 s (+128.60%) to the 0.6B call and 5.776 s (+76.80%) to the 1.7B call. Approximately 97.94% of the combined additional latency is attributed to model loading. Token generation rates change by less than 0.3%. The estimated round-trip penalty is 9.425 s under the tested single-resident setup, not a measured GharMind end-to-end cycle.
+
+The Pi's separate 100-scenario C01 deployment run completed in 55.47 s/scenario on average. Its full latency attribution remains open. The ongoing workstation GharMind-500 accuracy campaign uses 400 test scenarios per configuration and has not been run on the Pi.
+
+[Experiment report and aggregate results](experiments/raspberry_pi/model_switching/README.md) · [Website visualization](https://engrhamzaaliimran.github.io/homemind.html#model-switching-benchmark)
+
 ## Latest evaluation — generation-budget investigation 
 
 The original 200-token budget caused severe truncation in Qwen3 4B and 30B. To investigate this rather than dismiss the models as incapable, eight controlled Group A runs retained the Stage 02.2 prompt and tool infrastructure and varied only the Mind model and generation limit (200/400/800/1,600). The combined recent record now contains **37 configuration runs, 3,700 scenario evaluations and 4,440 user turns** on 100 unique scenarios.
@@ -119,8 +136,7 @@ Across 120 responses, **87 were accepted unchanged**, **22 bypassed the keyword-
 
 [Full Stage 02.3 JSONL trace](experiments/results/stage_02_eval_20261020_225733.jsonl) · [Stage 02.2 trace](experiments/results/stage_02_eval_20261018_204026.jsonl) · [Stage 02 baseline report](experiments/stage_02_evaluation_report.md)
 
-### Stage 02.4: structured evidence-guided self-correction (3 November 2026)
-
+### Stage 02.4: structured evidence-guided self-correction
 **Research question:** Can structured feedback about actual tool execution help a small agentic language model correct unsupported responses without making additional tool calls?
 
 The initial **Qwen3 1.7B** LangChain agent still executes the same four simulated home tools. **Qwen3 0.6B** extracts claims and deterministic **Python** compares them against tool receipts. If an answer is unsupported, the main **1.7B** model receives the original request/answer, current and prior execution receipts, and unsupported claims, then generates **one tool-free revision**. The extractor and Python check the revision against the *same* receipts; an unsupported second attempt produces a conservative fallback. The correction stage is never bound to tools.
@@ -140,8 +156,7 @@ python src/04_export_evidence_correction_csv.py experiments/results/stage_02_eva
 
 [Stage 02.4 agent](src/02_4_evidence_self_correction_agent.py) · [Evaluation runner](src/03_run_evidence_correction_evaluation.py) · [Raw 100-scenario JSONL trace](experiments/results/stage_02_eval_20261103_163750.jsonl) · [100-scenario qualitative review CSV](experiments/results/stage_02_4_qualitative_judgments_20261103.csv) · [Evaluation report](experiments/stage_02_4_evaluation_report.md)
 
-### Stage 02.5: single-model extractor ablation (1 December 2026)
-
+### Stage 02.5: single-model extractor ablation
 **Question:** Can the same 1.7B model handle execution, extraction and correction without sacrificing verification reliability?
 
 On the same 100 scenarios / 120 turns, replacing the 0.6B extractor with 1.7B increased fallbacks from **8 to 15** and summed recorded scenario duration from **585.188 to 762.025 s** (+30.2%). Both runs passed 98/100 final-state checks and had 98/100 scenarios without unrequested mutations. Nominal distinct model parameters fell from 2.3B to 1.7B; peak RAM was not measured. Two unsupported revised answers escaped verification through empty extractions. This is a negative ablation, not a replacement for Stage 02.4. No new qualitative pass/partial/fail scores are available.
