@@ -1,0 +1,34 @@
+{
+  "tests": {
+    "R1": [
+      "qwen3:1.7b",
+      "qwen3:1.7b"
+    ],
+    "R2": [
+      "qwen3:0.6b",
+      "qwen3:0.6b"
+    ],
+    "R3": [
+      "qwen3:1.7b",
+      "qwen3:0.6b"
+    ],
+    "R4": [
+      "qwen3:0.6b",
+      "qwen3:1.7b"
+    ]
+  },
+  "options": {
+    "temperature": 0,
+    "num_thread": 4,
+    "num_ctx": 2048,
+    "num_predict": 64,
+    "seed": 42
+  },
+  "prompts": [
+    "List integers from 1 to 80, separated by commas.",
+    "List integers from 101 to 180, separated by commas."
+  ],
+  "repetitions": 300,
+  "think": false,
+  "randomization_seed": 42
+}
